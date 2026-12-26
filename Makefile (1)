@@ -1,0 +1,8 @@
+TARGET = nightporter
+OBJS = main_psp.o game.o
+CFLAGS = -O2 -G0 -Wall
+LIBS = -lpspge -lpspdisplay -lpspctrl -lpsppower -lpspaudio -lpsprtc -lm
+EXTRA_TARGETS = EBOOT.PBP
+PSP_EBOOT_TITLE = The Night Porter
+PSPSDK = $(shell psp-config --pspsdk-path)
+include $(PSPSDK)/lib/build.mak
